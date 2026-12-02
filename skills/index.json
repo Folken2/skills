@@ -1,6 +1,6 @@
 {
-  "version": 21,
-  "updated": "2026-11-03",
+  "version": 22,
+  "updated": "2026-12-02",
   "themes": {
     "software-development": [
       {
@@ -157,6 +157,38 @@
         "theme": "software-development",
         "path": "skills/software-development/code-review/SKILL.md",
         "raw_url": "https://raw.githubusercontent.com/Folken2/skills/main/skills/software-development/code-review/SKILL.md"
+      },
+      {
+        "name": "create-mcp-app",
+        "description": "This skill should be used when the user asks to \"create an MCP App\", \"add a UI to an MCP tool\", \"build an interactive MCP View\", \"scaffold an MCP App\", or needs guidance on MCP Apps SDK patterns, UI-resource registration, MCP App lifecycle, or host integration. Provides comprehensive guidance for building MCP Apps with interactive UIs.",
+        "author": "MCP Apps (modelcontextprotocol/ext-apps)",
+        "theme": "software-development",
+        "path": "skills/software-development/create-mcp-app/SKILL.md",
+        "raw_url": "https://raw.githubusercontent.com/Folken2/skills/main/skills/software-development/create-mcp-app/SKILL.md"
+      },
+      {
+        "name": "add-app-to-server",
+        "description": "This skill should be used when the user asks to \"add an app to my MCP server\", \"add UI to my MCP server\", \"add a view to my MCP tool\", \"enrich MCP tools with UI\", \"add interactive UI to existing server\", \"add MCP Apps to my server\", or needs to add interactive UI capabilities to an existing MCP server that already has tools. Provides guidance for analyzing existing tools and adding MCP Apps UI resources.",
+        "author": "MCP Apps (modelcontextprotocol/ext-apps)",
+        "theme": "software-development",
+        "path": "skills/software-development/add-app-to-server/SKILL.md",
+        "raw_url": "https://raw.githubusercontent.com/Folken2/skills/main/skills/software-development/add-app-to-server/SKILL.md"
+      },
+      {
+        "name": "migrate-oai-app",
+        "description": "This skill should be used when the user asks to \"migrate from OpenAI Apps SDK\", \"convert OpenAI App to MCP\", \"port from window.openai\", \"migrate from skybridge\", \"convert openai/outputTemplate\", or needs guidance on converting OpenAI Apps SDK applications to MCP Apps SDK. Provides step-by-step migration guidance with API mapping tables.",
+        "author": "MCP Apps (modelcontextprotocol/ext-apps)",
+        "theme": "software-development",
+        "path": "skills/software-development/migrate-oai-app/SKILL.md",
+        "raw_url": "https://raw.githubusercontent.com/Folken2/skills/main/skills/software-development/migrate-oai-app/SKILL.md"
+      },
+      {
+        "name": "convert-web-app",
+        "description": "This skill should be used when the user asks to \"add MCP App support to my web app\", \"turn my web app into a hybrid MCP App\", \"make my web page work as an MCP App too\", \"wrap my existing UI as an MCP App\", \"convert iframe embed to MCP App\", \"turn my SPA into an MCP App\", or needs to add MCP App support to an existing web application while keeping it working standalone. Provides guidance for analyzing existing web apps and creating a hybrid web + MCP App with server-side tool and resource registration.",
+        "author": "MCP Apps (modelcontextprotocol/ext-apps)",
+        "theme": "software-development",
+        "path": "skills/software-development/convert-web-app/SKILL.md",
+        "raw_url": "https://raw.githubusercontent.com/Folken2/skills/main/skills/software-development/convert-web-app/SKILL.md"
       }
     ],
     "growth": [

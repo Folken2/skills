@@ -8,7 +8,7 @@ This repo is a library of **SOPs written as executable markdown**. Each skill is
 
 ## Themes
 
-Twelve themes today — eleven roles and a meta-layer: **software-development**, **growth**, **backoffice**, **hr**, **sales**, **customer-support**, **finance**, **procurement**, **customer**, **ops**, **audit**, and **fleet** are deployable employee roles; **skillification** is the meta-layer that governs how skills themselves get promoted into this repo. Some skills are **owned** (authored/maintained here); others are **vendored-and-attributed** — high-quality upstream skills kept verbatim, credited to their source (see [Attributions](#attributions)).
+Thirteen themes today — twelve roles and a meta-layer: **software-development**, **growth**, **backoffice**, **hr**, **sales**, **customer-support**, **finance**, **procurement**, **customer**, **ops**, **audit**, and **fleet** are deployable employee roles; **skillification** is the meta-layer that governs how skills themselves get promoted into this repo. Some skills are **owned** (authored/maintained here); others are **vendored-and-attributed** — high-quality upstream skills kept verbatim, credited to their source (see [Attributions](#attributions)).
 
 ### software-development — the Engineer
 
@@ -36,6 +36,10 @@ Also depends on superpowers (Jesse Vincent / Prime Radiant, MIT) for core develo
 | vercel-react-best-practices | React/Next.js performance optimization guidelines from Vercel Engineering. | vercel *(vendored)* |
 | web-design-guidelines | Review UI code for Web Interface Guidelines compliance (accessibility, UX audit). | vercel *(vendored)* |
 | webapp-testing | Interact with and test local web apps using Playwright — verify, debug, screenshot. | community / uncredited |
+| create-mcp-app | Scaffold a new MCP App — an MCP tool paired with an HTML resource the host renders inline in the conversation. SDK setup, framework choice, build pipeline, testing. | MCP Apps *(vendored)* |
+| add-app-to-server | Add interactive UI to an existing MCP server's tools — tool analysis, MCP SDK v1→v2 migration, resource registration, app-only helper tools, CSP, graceful degradation. | MCP Apps *(vendored)* |
+| migrate-oai-app | Convert an OpenAI Apps SDK app to the open MCP Apps SDK — API mapping tables, `window.openai` → `App` handlers, before-finishing checklist. | MCP Apps *(vendored)* |
+| convert-web-app | Turn an existing web app into a hybrid — one codebase that works standalone in the browser and as an MCP App inside a host. | MCP Apps *(vendored)* |
 
 ### growth — the Growth marketer
 
@@ -212,6 +216,7 @@ MIT — see below. Owned skills are provided under MIT. Vendored skills remain u
 Several skills are vendored verbatim from upstream sources and credited to their authors. They are used under their respective licenses:
 
 - **Anthropic** — `frontend-design`, `mcp-builder`, and the official document skills `docx`, `pdf`, `pptx`, `xlsx` (from Anthropic's open-source Claude skills).
+- **MCP Apps** ([modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps), MIT / Apache-2.0) — `create-mcp-app`, `add-app-to-server`, `migrate-oai-app`, and `convert-web-app` are vendored verbatim from the official MCP Apps plugin's Agent Skills. Only their frontmatter gained `version` and `author`; the bodies are byte-identical to upstream. They teach an agent to build the interactive `ui://` interfaces that MCP hosts render inline.
 - **Vercel** — `vercel-react-best-practices` and `web-design-guidelines` (Vercel Engineering / Web Interface Guidelines).
 - **Supabase** — `supabase-postgres-best-practices`.
 - **Resend** — `resend` (and its sub-skills for sending, receiving, audiences, and broadcasts).

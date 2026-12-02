@@ -6,15 +6,19 @@ This repository is a library of **executable SOPs (skills)** for AI agents. Skil
 
 | Theme | Role | Skills |
 |-------|------|--------|
-| software-development | Software Engineer | 13 skills |
+| software-development | Software Engineer | 22 skills |
 | growth | Growth & Marketing | 12 skills |
 | backoffice | Admin & Operations | 5 skills |
-| hr | HR Professional | 3 skills |
+| hr | HR Professional | 5 skills |
 | sales | Sales Representative | 3 skills |
 | customer-support | Support Agent | 4 skills |
 | finance | Finance Analyst | 4 skills |
 | procurement | Procurement Specialist | 4 skills |
-| skillification | Meta — how to write skills | 2 skills |
+| customer | Customer Operations | 1 skill |
+| ops | Operations | 2 skills |
+| audit | Audit & Compliance | 1 skill |
+| fleet | Fleet Governance | 2 skills |
+| skillification | Meta — how to write skills | 4 skills |
 
 Full catalog: `skills/index.json`
 
@@ -79,4 +83,4 @@ Via MCP server (requires Nuvel):
 nuvel mcp serve --theme hr
 ```
 
-Available themes: `software-development`, `growth`, `backoffice`, `hr`, `sales`, `customer-support`, `finance`, `procurement`, `skillification`.
+Available themes: `software-development`, `growth`, `backoffice`, `hr`, `sales`, `customer-support`, `finance`, `procurement`, `customer`, `ops`, `audit`, `fleet`, `skillification`.
